@@ -1,0 +1,33 @@
+itemGroup.newyear_tab=New Year Mod
+
+key.categories.newyearmod=New Year Mod
+key.newyearmod.menu=Open Festive Menu
+key.newyearmod.talk=Talk to Villager
+key.newyearmod.sit=Sit at Table/Chair
+key.newyearmod.listen=Villagers Listen to Me
+
+tile.newyearmod.gift_box.name=Festive Gift Box
+tile.newyearmod.festive_garland.name=Glowing Garland
+tile.newyearmod.tree_star.name=Tree Topper Star
+tile.newyearmod.drink_glass_block.name=Festive Glass
+tile.newyearmod.festive_table.name=Festive Table
+tile.newyearmod.festive_chair.name=Festive Chair
+
+item.newyearmod.sparkler.name=Sparkler
+item.newyearmod.frost_staff.name=Frost Staff
+item.newyearmod.snow_cannon.name=Snow Cannon
+item.newyearmod.tangerine.name=Tangerine
+item.newyearmod.festive_cookie.name=Festive Cookie
+item.newyearmod.olivier_bowl.name=Olivier Salad
+item.newyearmod.roast_chicken.name=Roast Chicken
+item.newyearmod.champagne_bottle.name=Champagne
+item.newyearmod.cola_bottle.name=Cola
+item.newyearmod.sprite_bottle.name=Sprite
+item.newyearmod.fanta_bottle.name=Fanta
+item.newyearmod.skates_boots.name=Ice Skates
+item.newyearmod.santa_hat.name=Santa Hat
+item.newyearmod.reindeer_ears.name=Reindeer Ears
+item.newyearmod.twisted_hat.name=Twisted Festive Hat
+item.newyearmod.festive_sweater.name=Festive Sweater
+item.newyearmod.festive_pants.name=Festive Pants
+item.newyearmod.spoon.name=Festive Spoon

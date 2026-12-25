@@ -1,0 +1,33 @@
+itemGroup.newyear_tab=Новогодний Мод
+
+key.categories.newyearmod=Новогодний Мод
+key.newyearmod.menu=Открыть новогоднее меню
+key.newyearmod.talk=Поговорить с жителем
+key.newyearmod.sit=Сесть за стул/стол
+key.newyearmod.listen=Жители, слушайте меня
+
+tile.newyearmod.gift_box.name=Новогодний Подарок
+tile.newyearmod.festive_garland.name=Светящаяся Гирлянда
+tile.newyearmod.tree_star.name=Звезда на Ёлку
+tile.newyearmod.drink_glass_block.name=Праздничный Стакан
+tile.newyearmod.festive_table.name=Новогодний Стол
+tile.newyearmod.festive_chair.name=Новогодний Стул
+
+item.newyearmod.sparkler.name=Бенгальский Огонь
+item.newyearmod.frost_staff.name=Посох Мороза
+item.newyearmod.snow_cannon.name=Снего-пушка
+item.newyearmod.tangerine.name=Мандарин
+item.newyearmod.festive_cookie.name=Новогоднее Печенье
+item.newyearmod.olivier_bowl.name=Салат Оливье
+item.newyearmod.roast_chicken.name=Новогодняя Курица
+item.newyearmod.champagne_bottle.name=Шампанское
+item.newyearmod.cola_bottle.name=Кола
+item.newyearmod.sprite_bottle.name=Спрайт
+item.newyearmod.fanta_bottle.name=Фанта
+item.newyearmod.skates_boots.name=Коньки
+item.newyearmod.santa_hat.name=Новогодний Колпак (с помпоном)
+item.newyearmod.reindeer_ears.name=Оленьи Ушки
+item.newyearmod.twisted_hat.name=Закрученный Колпак
+item.newyearmod.festive_sweater.name=Новогодний Свитер
+item.newyearmod.festive_pants.name=Праздничное Трико
+item.newyearmod.spoon.name=Праздничная Ложка

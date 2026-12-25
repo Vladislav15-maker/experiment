@@ -1,1 +1,16 @@
-[{"modid":"wintervillage","name":"Winter Village","description":"Новогодний праздник, украшения и жители-танцоры для Minecraft 1.12.2","version":"1.0.0","mcversion":"1.12.2","authorList":["Winter Village"]}]
+[
+{
+  "modid": "newyearmod",
+  "name": "New Year Festive Mod",
+  "description": "Большой новогодний мод: украшенные жители с диалогами, песнями и танцами, отсчёт до Нового года, ёлки, пряничный домик, дом Щелкунчика, каток, праздничный стол, напитки, паркур, Only Up и подарки.",
+  "version": "1.0.0",
+  "mcversion": "1.12.2",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Vlad"],
+  "credits": "Created for Minecraft 1.12.2 Forge",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
